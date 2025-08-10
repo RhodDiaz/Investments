@@ -1,0 +1,19 @@
+BBVA_TICKERS = [
+    "BBVADIGC.MX",
+    "BBVASICC.MX",
+    "BBVANDQC.MX",
+    "BBVALIQB.MX",
+    "BBVACC.MX",
+    "BBVAESGC.MX",
+    "BBVAUSB.MX",
+    "BBVARVC.MX",
+    "BBVAEMGB.MX",
+    "B+RVUS2B.MX",
+    "BBVAMC.MX",
+    "BBVAMA2C.MX",
+    "BBVAMA3C.MX",
+    "BBVAAC.MX",
+    "BBVAADC.MX",
+    "BBVACC.MX",
+    "BBVACDC.MX"
+]
