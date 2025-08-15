@@ -17,3 +17,23 @@ BBVA_TICKERS = [
     "BBVACC.MX",
     "BBVACDC.MX"
 ]
+
+MEX_TICKERS = [
+    "AXTELCPO.MX",
+    "AMXB.MX",
+    "BBVA.MX",
+    "BIMBOA.MX",
+    "CEMEXCPO.MX",
+    "CHDRAUIB.MX",
+    "CTAXTELA.MX",
+    "ESGMEXISHRS.MX",
+    "GCARSOA1.MX",
+    "GENIUS21.MX",
+    "GFINBURO.MX",
+    "GFNORTEO.MX",
+    "GMEXICOB.MX",
+    "KOFUBL.MX",
+    "MEGACPO.MX",
+    "NEMAKA.MX",
+    "WALMEX.MX",
+]
